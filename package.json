@@ -1,0 +1,13 @@
+{
+  "name": "integracao",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "",
+    "start": "node index.js"
+  },
+  "keywords": ["users: paula, gabi, clarice"],
+  "author": "Paula",
+  "license": "MIT",
+  "description": "Integração de Sistema"
+}
